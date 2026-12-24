@@ -2,18 +2,18 @@ package assignment_1;
 
 public class Assignment {
 
-        // Question 1: Clone an Array
+    // Question 1: Clone an Array
 
-        public static int[] cloneArray(int[] arr) {
+    public static int[] cloneArray(int[] arr) {
 
-            int[] newArray = new int[arr.length];
+        int[] newArray = new int[arr.length];
 
-            for (int i = 0; i < arr.length; i++) {
-                newArray[i] = arr[i];
-            }
-
-            return newArray;
+        for (int i = 0; i < arr.length; i++) {
+            newArray[i] = arr[i];
         }
+
+        return newArray;
+    }
     // Question 3: Remove a Specific Element from an Array
 
     public static int[] removeElement(int[] arr, int value) {
@@ -209,3 +209,4 @@ public class Assignment {
 
 
 }
+

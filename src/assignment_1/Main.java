@@ -18,7 +18,7 @@ public class Main {
 
         for (int i = 0; i < copy.length; i++) {
             System.out.print(copy[i] + " ");
-         }
+        }
 
         // Question 3
 
@@ -159,3 +159,4 @@ public class Main {
 
 
 }
+

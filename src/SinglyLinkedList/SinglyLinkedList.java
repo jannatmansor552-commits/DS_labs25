@@ -1,4 +1,5 @@
-package SinglyLinkedList;
+
+    package SinglyLinkedList;
 
     public class SinglyLinkedList<E> {
         private Node<E> head=null;
